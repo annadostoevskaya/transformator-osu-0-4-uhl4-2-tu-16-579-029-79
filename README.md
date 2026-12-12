@@ -13,3 +13,7 @@ The model is 130 mm wide, 106 mm deep, and 135.5 mm high. The terminal blocks ex
 The geometry reflects this particular unit. Verify the mounting dimensions on the physical transformer before using them to lay out holes.
 
 ![Transformer and underside mounting view](osu-04-uhl42-rev7.png)
+
+## Archival research
+
+The original TU 16-579.029-79 document and an authoritative explanation of the 579 and 029 codes could not be located.
