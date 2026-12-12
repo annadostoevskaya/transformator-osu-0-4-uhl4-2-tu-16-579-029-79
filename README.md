@@ -14,6 +14,10 @@ The geometry reflects this particular unit. Verify the mounting dimensions on th
 
 ![Transformer and underside mounting view](osu-04-uhl42-rev7.png)
 
-## Archival research
+## Markings and archival research
 
-The original TU 16-579.029-79 document and an authoritative explanation of the 579 and 029 codes could not be located.
+- **OSU-0.4** is the model designation. The nameplate gives a rated apparent power of **0.4 kVA (400 VA)**.
+- **UHL4.2** denotes a version for temperate and cold climates, intended for indoor locations such as laboratories and permanent residential buildings. See [GOST 15150-69, Tables 1 and 2](https://ek.metalexpedition.ru/gost/gost_15150-69.pdf).
+- **TU 16-579.029-79** is the technical specification number on the nameplate. **16** is the Soviet sectoral code for the Ministry of Electrical Engineering Industry, and **79** indicates the 1979 edition. The same full number appears on [another OSU-0.4 transformer](https://www.kufar.by/item/1063792319). See the [Soviet rules for designating technical specifications](https://www.zavodsz.ru/files/gost/GOST-2_114-70.pdf#page=10) and the [list of sectoral codes](https://kodeks.karelia.ru/api/show/468221009).
+
+The original technical specification and an authoritative explanation of **579** and **029** could not be located. The [Russian State Archive of the Economy guide](https://guides.rusarchives.ru/node/6919) lists records of the ministry's technical department for 1976–1980 under **fond 419, inventory 2**. No specific file containing this specification has been identified.
